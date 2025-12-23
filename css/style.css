@@ -1,0 +1,47 @@
+.card img {
+  height: 300px;
+  object-fit: cover;
+}
+
+.fa-star {
+  color: gold;
+}
+.card h6 {
+  font-weight: 600;
+}
+
+.card small {
+  font-size: 0.85rem;
+}
+.card .fa-heart {
+  font-size: 1.1rem;
+}
+
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.card {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar {
+  transition: background-color 0.3s ease;
+}
+
+.btn {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.form-control {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.modal-content {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+a {
+  transition: color 0.3s ease;
+}
+

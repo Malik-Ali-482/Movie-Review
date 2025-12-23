@@ -1,0 +1,159 @@
+:root {
+  --bg-color: #ffffff;
+  --text-color: #212529;
+  --card-bg: #ffffff;
+  --card-border: #dee2e6;
+  --navbar-bg: #212529;
+  --navbar-text: #ffffff;
+  --link-color: #007bff;
+  --link-hover: #0056b3;
+  --btn-primary-bg: #007bff;
+  --btn-primary-text: #ffffff;
+  --btn-primary-hover: #0056b3;
+  --btn-outline-light: #f8f9fa;
+  --btn-outline-light-hover: #e9ecef;
+  --input-bg: #ffffff;
+  --input-border: #ced4da;
+  --input-text: #495057;
+  --modal-bg: #ffffff;
+  --modal-border: #dee2e6;
+  --badge-bg: #007bff;
+  --badge-text: #ffffff;
+}
+
+body.dark {
+  --bg-color: #121212;
+  --text-color: #f1f1f1;
+  --card-bg: #2c3e50;
+  --card-border: #34495e;
+  --navbar-bg: #000000;
+  --navbar-text: #ffffff;
+  --link-color: #4dabf7;
+  --link-hover: #339af0;
+  --btn-primary-bg: #4dabf7;
+  --btn-primary-text: #ffffff;
+  --btn-primary-hover: #339af0;
+  --btn-outline-light: #495057;
+  --btn-outline-light-hover: #6c757d;
+  --input-bg: #2d2d2d;
+  --input-border: #495057;
+  --input-text: #f1f1f1;
+  --modal-bg: #2c3e50;
+  --modal-border: #34495e;
+  --badge-bg: #4dabf7;
+  --badge-text: #ffffff;
+}
+
+html {
+  background-color: var(--bg-color) !important;
+}
+
+body {
+  background-color: var(--bg-color) !important;
+  color: var(--text-color) !important;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.card {
+  background-color: var(--card-bg) !important;
+  border-color: var(--card-border);
+  color: var(--text-color) !important;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.navbar {
+  background-color: var(--navbar-bg) !important;
+  color: var(--navbar-text) !important;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .btn {
+  color: var(--navbar-text) !important;
+}
+
+a {
+  color: var(--link-color);
+}
+
+a:hover {
+  color: var(--link-hover);
+}
+
+.btn-primary {
+  background-color: var(--btn-primary-bg);
+  border-color: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+}
+
+.btn-primary:hover {
+  background-color: var(--btn-primary-hover);
+  border-color: var(--btn-primary-hover);
+}
+
+.btn-outline-light {
+  color: var(--btn-outline-light);
+  border-color: var(--btn-outline-light);
+}
+
+.btn-outline-light:hover {
+  background-color: var(--btn-outline-light);
+  color: var(--text-color);
+}
+
+.form-control {
+  background-color: var(--input-bg);
+  border-color: var(--input-border);
+  color: var(--input-text);
+}
+
+.form-control:focus {
+  background-color: var(--input-bg);
+  border-color: var(--link-color);
+  color: var(--input-text);
+}
+
+.modal-content {
+  background-color: var(--modal-bg);
+  border-color: var(--modal-border);
+  color: var(--text-color) !important;
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.badge {
+  background-color: var(--badge-bg);
+  color: var(--badge-text);
+}
+
+.text-muted {
+  color: #6c757d !important;
+}
+
+body.dark .text-muted {
+  color: #adb5bd !important;
+}
+
+.carousel-indicators button {
+  background-color: var(--btn-outline-light);
+}
+
+.carousel-indicators .active {
+  background-color: var(--btn-primary-bg);
+}
+
+.page-link {
+  background-color: var(--card-bg);
+  border-color: var(--card-border);
+  color: var(--text-color);
+}
+
+.page-link:hover {
+  background-color: var(--btn-primary-bg);
+  border-color: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+}
+
+.page-item.active .page-link {
+  background-color: var(--btn-primary-bg);
+  border-color: var(--btn-primary-bg);
+}
