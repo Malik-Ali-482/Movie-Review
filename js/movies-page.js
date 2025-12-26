@@ -13,6 +13,9 @@ const sortMovies = document.getElementById("sortMovies");
 
 populateGenreFilter();
 
+// Clear any pre-filled value from browser autofill
+searchInput.value = '';
+
 // Handle URL parameters
 const urlParams = new URLSearchParams(window.location.search);
 if (urlParams.get('sort') === 'rating') {
